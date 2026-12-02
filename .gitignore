@@ -7,3 +7,17 @@ app-cve-sim
 fmt
 __pycache__/
 *.pyc
+
+# lab binaries are provided by the course, not committed
+Lab5_bin/
+
+# local runtime / caches
+.venv/
+.gdb_history
+core
+core.*
+*.core
+
+# Part C deliverables (markdown is intentional here)
+!PartC_AI_Integration.md
+!PartC_agent_logs/**
